@@ -4,4 +4,7 @@ a.out
 *.i
 .DS_Store
 dot/dot1[0-8]
+dot/dot64
+mml/theme
 kadai/kadai
+kadai/theme_dot
